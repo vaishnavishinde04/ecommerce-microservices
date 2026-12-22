@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS `customer_db` CHARACTER SET utf8mb4;
+GRANT ALL ON `customer_db`.* TO 'shop'@'%';
+CREATE DATABASE IF NOT EXISTS `inventory_db` CHARACTER SET utf8mb4;
+GRANT ALL ON `inventory_db`.* TO 'shop'@'%';
+CREATE DATABASE IF NOT EXISTS `product_db` CHARACTER SET utf8mb4;
+GRANT ALL ON `product_db`.* TO 'shop'@'%';
+CREATE DATABASE IF NOT EXISTS `cart_db` CHARACTER SET utf8mb4;
+GRANT ALL ON `cart_db`.* TO 'shop'@'%';
+CREATE DATABASE IF NOT EXISTS `order_db` CHARACTER SET utf8mb4;
+GRANT ALL ON `order_db`.* TO 'shop'@'%';
+CREATE DATABASE IF NOT EXISTS `notification_db` CHARACTER SET utf8mb4;
+GRANT ALL ON `notification_db`.* TO 'shop'@'%';

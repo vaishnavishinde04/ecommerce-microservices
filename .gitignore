@@ -1,0 +1,12 @@
+target/
+.env
+*.pem
+*.key
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.log
+
+!**/src/test/resources/public.pem
